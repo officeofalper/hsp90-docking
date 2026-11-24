@@ -1,0 +1,58 @@
+[
+ {
+  "pdb": "2VCI",
+  "tan": 1.0,
+  "clash_protein": 1,
+  "clash_with_water": 1,
+  "min_dist": 2.36
+ },
+ {
+  "pdb": "2VCJ",
+  "tan": 0.797,
+  "clash_protein": 1,
+  "clash_with_water": 1,
+  "min_dist": 2.48
+ },
+ {
+  "pdb": "2XJX",
+  "tan": 0.359,
+  "clash_protein": 0,
+  "clash_with_water": 9,
+  "min_dist": 0.78
+ },
+ {
+  "pdb": "2BSM",
+  "tan": 0.333,
+  "clash_protein": 1,
+  "clash_with_water": 3,
+  "min_dist": 1.6
+ },
+ {
+  "pdb": "2CCS",
+  "tan": 0.169,
+  "clash_protein": 2,
+  "clash_with_water": 12,
+  "min_dist": 0.55
+ },
+ {
+  "pdb": "2FWZ",
+  "tan": 0.137,
+  "clash_protein": 1,
+  "clash_with_water": 19,
+  "min_dist": 0.71
+ },
+ {
+  "pdb": "1BYQ",
+  "tan": 0.09,
+  "clash_protein": 0,
+  "clash_with_water": 17,
+  "min_dist": 0.27
+ },
+ {
+  "pdb": "1YET",
+  "tan": 0.076,
+  "clash_protein": 1,
+  "clash_with_water": 6,
+  "min_dist": 0.79
+ }
+]
