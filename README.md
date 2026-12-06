@@ -4,7 +4,7 @@
 
 **Author:** Alper Öztürk
 
-**The claim being tested:** [sirt-docking](https://github.com/officeofalper/sirt-docking) ended with a rule — *when choosing among co-crystal structures of a target, prefer the one whose bound ligand is most similar to your compound.* On SIRT2 the separation was perfect: every receptor at Tanimoto ≥ 0.46 placed the ligand within 0.6 Å, every receptor at T ≤ 0.24 was 8–10 Å wrong.
+**The claim being tested:** [sirt-docking](https://github.com/officeofalper/sirt-docking) ended with a rule — *when choosing among co-crystal structures of a target, prefer the one whose bound ligand is most similar to your compound.* On SIRT2 the separation was perfect: all five receptors at Tanimoto ≥ 0.46 placed the ligand correctly — median RMSD 0.52 Å, worst case 0.90 Å — while all three at T ≤ 0.24 were 8–10 Å wrong.
 
 **The short answer:** the correlation survives and is if anything stronger (ρ = −0.83 here against −0.69 on SIRT2), and so does the steric mechanism behind it (ρ = +0.80 against +0.85) — but **the clean separation does not**. The rule is narrower than I wrote it, though not in the way I first reported: see Section 4.3, which corrects an earlier version of this file.
 
